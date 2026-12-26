@@ -4,7 +4,7 @@
 
 Copy ở máy này, dán ở máy kia.
 
-Farpaste chia sẻ clipboard giữa các máy Windows và Mac đã ghép với nhau: text, file và cả thư mục. Bạn vẫn copy và dán như bình thường, bằng Ctrl + C và Ctrl + V (⌘C và ⌘V trên Mac). Các máy không cần ở cùng một mạng.
+Farpaste chia sẻ clipboard giữa các máy Windows và Mac đã ghép với nhau: text, hình ảnh, file và cả thư mục. Bạn vẫn copy và dán như bình thường, bằng Ctrl + C và Ctrl + V (⌘C và ⌘V trên Mac). Các máy không cần ở cùng một mạng.
 
 **[Tải bản mới nhất](https://github.com/hoangmv-labs/Farpaste/releases/latest)**
 
@@ -53,7 +53,9 @@ Ghép xong, bạn copy ở một máy rồi dán ở máy kia. Các mục khác 
 
 - **Máy đã copy phải đang bật và có mạng.** File chỉ được tải khi bạn dán.
 - **Giới hạn:** kích thước file không bị giới hạn. Mỗi lần copy được tối đa 100.000 file và thư mục; text tối đa 64 MB.
-- **Hình ảnh:** chưa copy được ảnh trực tiếp, ví dụ ảnh chụp màn hình trong clipboard. File ảnh thì gửi được.
+- **Hình ảnh:** ảnh chụp màn hình trong clipboard hay ảnh copy từ trình duyệt được gửi từ bản 0.1.1, tối đa 64 MB. Bạn dán được vào ứng dụng nào nhận ảnh. Máy còn dùng bản 0.1.0 chỉ nhận được một file `.png`.
+- **Copy có cả chữ lẫn ảnh,** như các ô trong Excel: chỉ chữ được gửi.
+- **Dán ảnh lớn trên Windows:** Windows chỉ chờ trong 30 giây. Nếu ảnh cần lâu hơn, Farpaste vẫn tải tiếp và bạn chỉ cần dán lại.
 - **App và script giữa hai máy Mac:** hãy nén thành file zip trước khi copy, vì quyền chạy và liên kết (symlink) không được gửi kèm.
 - **Dán file lớn trên Mac:** ứng dụng đang dán phải chờ file tải xong. Quá 20 giây thì Farpaste tải tiếp ở nền và báo khi bạn dán lại được. Đừng copy gì khác trong lúc đó, nếu không việc tải sẽ dừng.
 - **Mở file nhận được trên Mac:** macOS coi chúng như file tải từ mạng nên có thể hỏi lại hoặc chặn. Nếu bạn tin file đó, hãy chọn **Vẫn mở** trong **Quyền riêng tư & Bảo mật**.
